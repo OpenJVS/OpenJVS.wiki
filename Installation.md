@@ -1,4 +1,4 @@
-Start by installing Raspberry Pi OS onto your Raspberry Pi, you can get this from [here](https://www.raspberrypi.org/software/operating-systems/).
+Start by installing __Raspberry Pi OS Lite__ onto your Raspberry Pi, you can get this from [here](https://www.raspberrypi.org/software/operating-systems/).
 
 SSH into your Raspberry Pi.
 
